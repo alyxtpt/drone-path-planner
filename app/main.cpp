@@ -1,5 +1,5 @@
-#include "../include/Grid3D.hpp"
-#include "../include/Vector3i.hpp"
+#include "Grid3D.hpp"
+#include "Vector3i.hpp"
 #include <iostream>
 
 int main() {
